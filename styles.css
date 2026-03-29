@@ -1,0 +1,39 @@
+h1{
+    
+    font-weight: bolder;
+    font-size: xx-large;
+    color:rgb(0, 46, 130);
+    text-align:center;
+}
+h2{
+    color:darkblue;
+    text-align:left;
+    text-decoration:underline;
+}
+h3{
+    text-align: center;
+}
+.portfolio-pic-container{
+    text-align: center;
+}
+.portfolio-table{
+    width:60%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color:gray;
+    box-shadow: 0 4px 10px rgba(0,0,0,0,1);
+}
+.portfolio-table th{
+    background-color:black;
+    color:white;
+    padding: 12px;
+}
+.portfolio-table td{
+    padding: 12px;
+    text-align:center;
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+  
